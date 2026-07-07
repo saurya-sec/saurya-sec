@@ -62,7 +62,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 <img width="200px" alt="Skull" src="https://media.tenor.com/XP4tw9P1yFoAAAAM/dedsec.gif"/>
 </td>
 <td>
-<img width="600px" alt="Snake" src="./dist/ocean.gif"/>
+<img width="600px" alt="Snake" src="ocean.gif"/>
 </td>
 </tr>
 </table>
