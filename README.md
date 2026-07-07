@@ -55,3 +55,14 @@ My journey in computer science has led me to develop a passion for cybersecurity
 ## Projects
 - <a href="https://github.com/saurya-sec/Detection-lab/tree/main">Detection Lab</a>
 - SOC Automation Project
+
+<table>
+<tr>
+<td width="200px">
+<img width="200px" alt="Skull" src="https://media.tenor.com/XP4tw9P1yFoAAAAM/dedsec.gif"/>
+</td>
+<td>
+<img width="600px" alt="Snake" src="./dist/ocean.gif"/>
+</td>
+</tr>
+</table>
